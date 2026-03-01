@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>Tarea UNIDEP</title>
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo">UNIDEP</div>
+        <nav class="header-buttons">
+            <a href="https://aya10-unidep.csweb.mx" class="btn btn-login">Aya 10</a>
+            <a href="https://unidep.mx/" class="btn btn-signup">Página de UNIDEP</a>
+        </nav>
+    </header>
+
+    <main class="grid-container">
+        <section class="card-section">
+            <article class="card">
+                <br/>
+                <br/>
+                <br/>
+                <h2>Tarea de UNIDEP</h2>
+                <h3>Escribe tu nombe y preciona el botón para recibir un saludo de la página web</h3>
+                <br/>
+                <input type="text" id="campoTexto" class="input-moderno" placeholder="Escribe tu nombre">
+                <button onclick="alerta()" id="btnClick" class="btn btn-signup">Boton Recibe un Saludo!!!</button>
+            </article>
+            <br/>
+            <br/>
+            <img src="unidep.png" alt="Descripción descriptiva" style="width: 15%;"/>
+        </section>
+    </main>
+
+    <Script>     
+    function alerta()
+    {
+        const boton = document.getElementById('btnClick');
+        var texto = document.getElementById("campoTexto").value;
+        boton.addEventListener("click", function(){alert("Hola " + texto)});
+    }
+    </script>
+
+    <template id="card-template">
+        <div class="dynamic-card">
+            <h3></h3>
+            <p></p>
+        </div>
+    </template>
+</body>
+</html>

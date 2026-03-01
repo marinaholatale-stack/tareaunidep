@@ -1,0 +1,117 @@
+:root {
+    --primary-color: #3498db;
+    --spacing: 20px;
+}
+
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+h1 {
+    color: #333;
+}
+
+/* Selector Universal y Box Model */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Grid Layout */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing);
+    padding: var(--spacing);
+}
+
+/* Posicionamiento Sticky */
+/* Contenedor del Header */
+.main-header {
+    background-color: #333;
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between; /* Separa logo y botones */
+    align-items: center; /* Centra verticalmente */
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* Contenedor de los botones */
+.header-buttons {
+    display: flex;
+    gap: 10px; /* Espacio entre los dos botones */
+}
+
+/* Estilos de los botones (enlaces) */
+.btn {
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.btn-login {
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+}
+
+.btn-login:hover {
+    background-color: white;
+    color: #333;
+}
+
+.btn-signup {
+    background-color: #007bff;
+    color: white;
+}
+
+.btn-signup:hover {
+    background-color: #0056b3;
+}
+
+/* Responsive: botones apilados en pantallas pequeñas */
+@media (max-width: 600px) {
+    .main-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+/* Selectores Avanzados */
+.nav-list li:not(:last-child) {
+    margin-right: 15px;
+}
+
+.card::before {
+    content: "Ejercicios prácticos aplicando HTML, CSS y Javascript";
+    color: var(--primary-color);
+}
+
+.input-moderno {
+    /* 1. Tamaño y forma */
+    width: 100%;
+    max-width: 400px;
+    padding: 12px 15px; /* Espaciado interno */
+    margin: 10px 0;
+    box-sizing: border-box; /* Importante para que el padding no aumente el tamaño total */
+    
+    /* 2. Bordes y fondo */
+    border: 2px solid #ccc;
+    border-radius: 8px; /* Bordes redondeados */
+    background-color: #fff;
+    
+    /* 3. Tipografía */
+    font-size: 16px;
+    color: #333;
+    
+    /* 4. Transición suave */
+    transition: all 0.3s ease;
+}
